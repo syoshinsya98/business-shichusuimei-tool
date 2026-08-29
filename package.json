@@ -1,0 +1,19 @@
+{
+  "name": "business-shichusuimei-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@openfate/bazi-engine": "1.1.2"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "vite": "7.1.3"
+  }
+}
